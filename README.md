@@ -36,10 +36,7 @@ I build quality engineering functions and the automation that powers them. Over 
 
 ### 🚀 Featured projects
 
-| Project | What it shows |
-|---|---|
-| **Quality-gate reference framework** *(in progress)* | Playwright + TypeScript framework covering UI, REST and GraphQL APIs, axe-core accessibility and k6 load checks, run in GitHub Actions as a merge-blocking quality gate |
-| **AI test agent with human review** *(in progress)* | Turns a plain-English user story into Playwright tests and opens them as a pull request for a person to approve, plus AI-powered failure triage |
+| **[Quality-gate reference framework](https://github.com/jawarian/Playwright-Framework-Typescript)** | Playwright + TypeScript framework covering UI, REST and GraphQL APIs, axe-core accessibility and k6 load checks, run in GitHub Actions as a merge-blocking quality gate |
 
 ### 📝 Case studies
 
